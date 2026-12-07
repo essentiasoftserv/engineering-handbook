@@ -185,6 +185,16 @@ Git is the most famous Version Control system. Learning and using it for every p
 Reference: https://git-scm.com/book/en/v2
 Interactive Tutorial: https://gitimmersion.com/
 
+
+## The Shell & Shell Scripting
+
+Engineers spend a massive part of their day navigating files, running builds, inspecting logs, and gluing different tools together. Doing this manually through graphical interfaces is slow, repetitive, and prone to human error.
+The shell gives you direct, text-based control over your machine, and shell scripting lets you turn those everyday commands into repeatable programs. Whether you are automating a local setup, parsing server logs, or writing deployment pipelines, knowing your way around the shell is a core engineering skill that saves hours of manual work.
+
+Guide: https://effective-shell.com/introduction/
+
+
+
 Developer tools
 Team work, collaboration, accountability 
 Problem solving approaches: recursively breaking large problems down into smaller problems.
